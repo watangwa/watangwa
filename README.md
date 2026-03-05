@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @watangwa
-- 👀 I’m interested in DevOps and Cybersecurity
-- 🌱 I’m currently learning DevOps
-- 💞️ I’m looking to collaborate on CI/CD pipeline
+- 👀 I’m interested in DevOps, AppSec, Cybersecurity, and AI Product Management
+- 🌱 I’m currently learning AI Product Management
+- 💞️ I’m looking to collaborate on AI Product Management tools
 - 📫 How to reach me +18322314711
 
 <!---
