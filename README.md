@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @watangwa
-- 👀 I’m interested in DevOps, AppSec, Cybersecurity, and AI Product Management
-- 🌱 I’m currently learning AI Product Management
-- 💞️ I’m looking to collaborate on AI Product Management tools
+- 👀 I’m interested in AI GRC, Vuln Mgmt, DevOps, AppSec, Cybersecurity, and AI Product Management
+- 🌱 I’m currently teaching AI Governance, Risk and Compliance
+- 💞️ I’m looking to collaborate on AI GRC - AI Implementation, Audit and reserach
 - 📫 How to reach me +18322314711
 
 <!---
